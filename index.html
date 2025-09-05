@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Absensi Siswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📝 Absensi Siswa SMKN 1 Talaga</h1>
+  <div id="clock"></div>
+
+  <div class="container">
+    <input type="text" id="nama" placeholder="Nama Siswa">
+    <select id="status">
+      <option value="Hadir">Hadir</option>
+      <option value="Izin">Izin</option>
+      <option value="Sakit">Sakit</option>
+      <option value="Alpha">Alpha</option>
+    </select>
+    <button class="btn btn-tambah" onclick="tambahData()">Tambah</button>
+    <button class="btn btn-reset" onclick="resetData()">Reset</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Nama</th>
+        <th>Status</th>
+        <th>Tanggal</th>
+        <th>Jam Masuk</th>
+      </tr>
+    </thead>
+    <tbody id="tabel-body">
+      <!-- Data absensi masuk di sini -->
+    </tbody>
+  </table>
+
+  <p class="footer">Dibuat oleh <b>OKTAVIANI AULIA</b> – Kelas XII SMKN 1 Talaga</p>
+
+  <!-- Notifikasi -->
+  <div id="notif"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
